@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>Brainiverse: Learning is Exploring</title>
+    <link rel="stylesheet" type="text/css" href="CSS/stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/solid.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/fontawesome.min.css">
+    <link rel="shortcut icon" href="textures/foundlogo.ico" />
+    <link href='http://fonts.googleapis.com/css?family=Suranna|Roboto:300' rel='stylesheet' type='text/css'>
+    <audio autoplay src="https://drive.google.com/uc?id=1MDX2XDdknSZL_uucXZPSnJZ0F6cnYV-p">
+    </audio>
+
+    <audio autoplay src="https://drive.google.com/uc?id=1KJJXBHfzvcmwGTGf7R3RWyVeRhof7XBz">
+    </audio>
+    
+    <script>
+        document.addEventListener("click",()=>{document.getElementsByTagName("audio")[0].play()});
+
+        function hidestuff() {
+  var x = document.getElementById("circularMenu1");
+  if (x.style.display === "block") {
+    x.style.display = "none";
+  } else {
+    x.style.display = "block";
+  }
+}
+        // document.getElementById('circularMenu').addEventListener('click', hidestuff);
+
+    
+        // document.frames["diviframe"].onload = function(){
+//             var $iframe = document.getElementByID('#diviframe');
+// var childDocument = iframe.contentDocument ? iframe.contentDocument : iframe.contentWindow.document;
+//  childDocument.documentElement.scrollTop = 800;
+    // }
+       
+    </script>
+    <script src='jQuery/jquery.js'></script>
+    <script src='jQuery/tinyScrollBar.js'></script>
+    <script src='jQuery/circleLoad.js'></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+		integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+		crossorigin="anonymous"></script>
+     <script>
+        var rotation = -50;
+
+        function logoTrigger() {
+            return window.setInterval(function() {
+                rotation += 1;
+                $('#circle').rotate(rotation);
+            }, 20);
+        };
+        var logotrigger = logoTrigger();
+    </script>
+        
+</head>
+
+<body>
+    <div class="overlay"></div>
+    <!-- <div class="overlay2"></div> -->
+    <div id="logotitle"> 
+        <!-- <p class="title">B R A I N I V E R S E </p> -->
+        <!-- <div id="subtitle">Learning is a journey..</div> -->
+        <div id="logoswitch">
+            <div id="circle"></div>
+            
+        </div>
+        <div id="loading" class="centered"><h1> LOADING </h1> </div>
+        <div id="start"  style="display:none" class="centered"><h1><a href="#">EXPLORE</a></h1></div>
+    </div>
+
+    <!-- <div id="pointer"></div>
+    <div id='debug'></div> -->
+
+    <div id="overlayer">
+
+      
+       
+
+        <div id="articleGUI" style="display:none"></div>
+
+    
+
+        <div id="circularMenu" class="circular-menu" onclick="hidestuff()">
+
+            <a class="floating-btn"  document.getElementById('circularMenu').classList.toggle('active')  >
+              <i class="fa-solid fa-circle"></i>
+            </a>
+          
+            <menu class="items-wrapper">
+              <a id="taggle" href="#" class="menu-item fa fa-moon"  ></a>
+              <a id="fly" href="#" class="menu-item fa fa-rocket"></a>
+              <a id="galaxy" href="#" class="menu-item fa fa-map"></a>
+              <a id="showhistory" href="#" class="menu-item fa fa-history "></a>
+            </menu>
+          
+          </div>
+          <div id="joystick" class="circular-menu">
+            <a class="floating-btn"    >
+                <i class="fa-solid fa-circle"></i>
+              </a>
+          </div>
+          
+
+          <div id="circularMenu1" class="circular-menu circular-menu-left" onclick="display()" >
+          
+            <a class="floating-btn" document.getElementById('circularMenu').classList.toggle('active');  >
+              <i class="fa-solid fa-circle"></i>
+            </a>
+          
+            <menu class="items-wrapper">
+                
+              <a id="ans1" href="#" class="menu-item fa-solid fa-a"></a>
+              <a id="ans2" href="#" class="menu-item fa-solid fa-b"></a>
+              <a id="ans3" href="#" class="menu-item fa-solid fa-c"></a>
+              <a id="ans4" href="#" class="menu-item fa solid fa-d"></a>
+              <!-- hidesearch hidewiko -->
+
+              <!-- <a id="ans1" href="#" class="menu-item fa-solid fa-a" onclick="checkAns('1')"></a>
+              <a id="ans2" href="#" class="menu-item fa-solid fa-b" onclick="checkAns('2')"></a>
+              <a id="ans3" href="#" class="menu-item fa-solid fa-c" onclick="checkAns('3')"></a>
+              <a id="ans4" href="#" class="menu-item fa solid fa-d" onclick="checkAns('4')"></a> -->
+            </menu>
+          
+          </div>
+
+        <div id="UIlayer" style="display:none">
+            <!-- <div id="pageTitle">
+                <span id="articlename">Pick an article</span>
+            </div> -->
+            <div id="wikipediaBox">
+                <div id="wikiheader">
+                    <a id='expandarticle' href="#">View fullscreen</a>
+                </div>
+                <div id="wikiInfo"></div>
+            </div>
+
+            <div id="quizbox">
+                <div class="quizes">
+                    <div id="quiz"></div>
+                </div>
+                <div class="score_name">
+                    <div id="score_name"><p><strong>Score Card</strong></p></div>
+                    <div id="score">
+                        <hr>
+                        <p>You have</p>
+                        <div id="points"> </div>
+                        <p>Points</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="links">
+                <div id="linksheader"> Article links</div>
+                <div id="destination"></div>
+            </div>
+
+
+            <div id="history">
+            <div id="linksheader">Previous visits</div>
+                <div id="previousvisits"></div>
+            </div>
+
+
+            <div>
+            </div>
+        
+            <!-- <div id="debug">
+                <p></p>
+            </div> -->
+            <div id="searchbar">
+                <form id="searchArticle">
+                    <input type="text" placeholder="🔍 Search for knowledge planets" id="searchvalue">
+                </form>
+                <div id="searchResults"></div>
+            </div>
+          
+            <!-- <div id="legend"></div> -->
+        </div>
+        <!-- <div id="stats"></div> -->
+    </div>
+
+
+    <div id="fullScreenArticle" style="display:none">
+        <div id="fullScreenContent"></div>
+    </div>
+    <div id="close" style='display:none'>
+        <div class="fade">
+            <a href="#">
+                <div>
+                    <img src="textures/icons/back.png" />
+                </div>
+                <div>back</div>
+            </a>
+        </div>
+    </div>
+
+    <div id="noWebGL" style="display:none">
+        <p>Hello, there seems to be a problem with your browser.</p>
+        <!-- <p>WikiGalaxy visualizes wikipedia data in three dimensions. This requires webGL, a cutting edge technology all new web browsers support</p> -->
+        <p>See how you can activate webGL or update your browser here:</p>
+        <a href='http://get.webgl.org' class='warninglink'>http://get.webgl.org</a>
+    </div>
+    
+     <script> $('.title').circleType({radius:520});
+        $('#subtitle').circleType({radius:520,dir:-1});
+        $('#circle').circleProgress({
+    startAngle:-Math.PI/2,
+    thickness:2,
+    value: 1,
+    size:200,
+    animate:false,
+    fill: {gradient:["#f90058","#bf8bff","#07d6a1","#ff9a00","#ffff66","#0292ef"]}
+    });
+
+    </script>
+    <script src='scripts/WebGLtest.js'></script>
+    <script src='scripts/Session.js'></script>
+    <script src='scripts/Stats.js'></script>
+    <script src='scripts/MyWikipediaAPI.js'></script>
+    <script src='scripts/Article.js'></script>
+    <script src='Three/three.js'></script>
+    <script src='Three/stats.js'></script>
+    <script src='scripts/Collisions.js'></script>
+    <script src='Three/THREEx.KeyboardState.js'></script>
+    <script src='Three/THREEx.WindowResize.js'></script>
+    <script src='Three/THREEx.FullScreen.js'></script>
+    <script src='scripts/Galaxy.js'></script>
+    <script src='scripts/OrbitControl.js'></script>
+    <script src='scripts/UI.js'></script>
+    <script src='scripts/main.js'></script>
+    <script src='scripts/quiz.js'></script>
+    <script src='scripts/joy.js'></script>
+</body>
+
+</html>
